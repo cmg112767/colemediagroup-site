@@ -115,3 +115,17 @@ a.cmg-spot{display:block;text-decoration:none!important;color:inherit}
 @media (width<=760px){.no1-bar-btn .lg{display:none}.no1-bar-btn .sm{display:inline}.no1-bar-btn{font-size:14px;padding:10px 12px}.no1-bar-txt strong{font-size:20px}.no1-bar-seal{width:52px;height:58px}}
 .no1-hire-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 @media (width<=600px){.no1-hire-btns a{width:100%;justify-content:center}}
+
+/* Phones: make the hero and small labels easy to read */
+@media (max-width:768px){
+  .cmg-hero:after{background:linear-gradient(#04070f66 0%,#04070f8c 35%,#04070fa6 70%,#04070fd9 100%)}
+  .cmg-hero-title .lit{color:#fff;background:none;-webkit-background-clip:border-box;background-clip:border-box}
+  .cmg-hero-title .lit:last-child{color:var(--cmg-ice)}
+  .cmg-hero-title,.cmg-hero-lede{text-shadow:0 2px 4px #000,0 0 18px #000e}
+  .cmg-hero-lede{color:#e6edf7;font-size:18px;line-height:1.5}
+  .cmg-hero-kicker{font-size:12px}
+  .cmg-hero-tag{font-size:12px;color:#cfe3ff;background:#04070fcc}
+  .cmg-stat-lab{font-size:13px;color:#b7c5d9;letter-spacing:.12em;line-height:1.5}
+  .cmg-spot-code,.cmg-spot-len,.cmg-card-tag{font-size:12px}
+  .cmg-l3 *{font-size:12px}
+}
