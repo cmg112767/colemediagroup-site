@@ -11,14 +11,13 @@
   if (hv) {
     var small = matchMedia('(max-width: 768px)').matches;
     if (small) hv.poster = 'assets/world/set-tour-mobile-poster.jpg';
-    var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!still) {
-      var go = function () {
-        hv.src = small ? 'assets/world/set-tour-mobile.mp4' : 'assets/world/set-tour.mp4';
-        var p = hv.play(); if (p && p.catch) p.catch(function () {});
-      };
-      if (document.readyState === 'complete') setTimeout(go, 300); else addEventListener('load', function () { setTimeout(go, 300); });
-    }
+    var go = function () {
+      hv.muted = true;
+      hv.src = small ? 'assets/world/set-tour-mobile.mp4' : 'assets/world/set-tour.mp4';
+      var p = hv.play(); if (p && p.catch) p.catch(function () {});
+    };
+    // start as soon as the page is readable (the original site always played it)
+    if (document.readyState !== 'loading') go(); else addEventListener('DOMContentLoaded', go);
   }
 
   // running timecode in the lower third
