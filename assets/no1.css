@@ -113,3 +113,5 @@ a.cmg-spot{display:block;text-decoration:none!important;color:inherit}
 @media (width>760px) and (width<1100px){.no1-bar-txt strong{font-size:28px}}
 .no1-bar-btn .sm{display:none}
 @media (width<=760px){.no1-bar-btn .lg{display:none}.no1-bar-btn .sm{display:inline}.no1-bar-btn{font-size:14px;padding:10px 12px}.no1-bar-txt strong{font-size:20px}.no1-bar-seal{width:52px;height:58px}}
+.no1-hire-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+@media (width<=600px){.no1-hire-btns a{width:100%;justify-content:center}}
