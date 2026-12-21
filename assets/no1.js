@@ -51,7 +51,7 @@
     var tpl = document.getElementById('no1-tpl');
     lb = document.createElement('div');
     lb.className = 'cmg-lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-label', 'Bullseye Blower is number one');
-    lb.innerHTML = '<div class="cmg-lb-monitor no1-mon"><div class="cmg-lb-top"><span class="cmg-rec"></span><span>#1 NATIONALLY · BULLSEYE BLOWER</span><button class="cmg-lb-close" type="button">CLOSE ✕</button></div></div>';
+    lb.innerHTML = '<div class="cmg-lb-monitor no1-mon"><div class="cmg-lb-top"><span class="cmg-rec"></span><span>#1 ON THE CHART · BULLSEYE BLOWER</span><button class="cmg-lb-close" type="button">CLOSE ✕</button></div></div>';
     lb.firstChild.appendChild(tpl.content.cloneNode(true));
     lb.addEventListener('click', function (e) {
       if (e.target === lb || e.target.classList.contains('cmg-lb-close')) { close(); return; }
