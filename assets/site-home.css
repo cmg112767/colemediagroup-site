@@ -181,3 +181,8 @@ a.cmg-spot{display:block;text-decoration:none!important;color:inherit}
 .price-btn:hover{border-color:#8fd4ff;background:rgba(46,123,255,.18);color:#fff!important}
 .no1-hire-btns .no1-call{border-color:#3a5f99;background:rgba(46,123,255,.08);color:#cfe3ff!important}
 @media(max-width:760px){.no1-hire-btns a,.tour-row a{width:100%}}
+
+.work-sub{margin:0 0 22px;scroll-margin-top:110px}
+.work-sub h3{font-family:var(--cmg-disp);font-size:clamp(18px,2.2vw,24px);letter-spacing:.06em;text-transform:uppercase;color:var(--cmg-text);margin:0 0 6px;padding-left:14px;border-left:3px solid #f0b323}
+.work-sub p{color:var(--cmg-dim);margin:0;padding-left:17px}
+.work-sub-2{margin-top:64px}
