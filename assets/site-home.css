@@ -166,3 +166,8 @@ a.cmg-spot{display:block;text-decoration:none!important;color:inherit}
 .work-more{display:none}
 @media (max-width:900px){.home-contact{grid-template-columns:1fr;gap:30px}}
 @media (max-width:760px){#work .cmg-spot:nth-child(n+7),#latest .cmg-spot:nth-child(n+7){display:none}.work-more{display:block}}
+
+.price-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--cmg-head,"Rajdhani",sans-serif);font-weight:700;font-size:18px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;color:#ffe07a!important;border:2px solid #f0b323;background:rgba(240,179,35,.10);border-radius:4px;padding:15px 26px;transition:.18s}
+.price-btn:hover{background:rgba(240,179,35,.22);color:#fff3c4!important}
+.tour-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+@media(max-width:760px){.price-btn{width:100%;font-size:16px}.tour-row .tour-btn{width:100%}}

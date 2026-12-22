@@ -234,3 +234,8 @@ section.s:has(>.prose),section.s:has(>.faq),section.s:has(>.moxies){padding:52px
 @media (max-width:600px){.tb-bot{flex-wrap:wrap}.tb-bot p{order:-1;flex-basis:100%}#tourbox .tb-bot button{flex:1}}
 .foot-links{display:flex;flex-wrap:wrap;gap:6px 18px;width:100%}
 .nav ul a{white-space:nowrap}@media (min-width:761px) and (max-width:960px){.nav ul{gap:13px}.nav ul a{font-size:13px;letter-spacing:.03em}.nav .cta{padding:8px 11px}}
+
+.price-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--cmg-head,"Rajdhani",sans-serif);font-weight:700;font-size:18px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none!important;color:#ffe07a!important;border:2px solid #f0b323;background:rgba(240,179,35,.10);border-radius:4px;padding:15px 26px;transition:.18s}
+.price-btn:hover{background:rgba(240,179,35,.22);color:#fff3c4!important}
+.tour-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+@media(max-width:760px){.price-btn{width:100%;font-size:16px}.tour-row .tour-btn{width:100%}}
