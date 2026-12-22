@@ -171,3 +171,13 @@ a.cmg-spot{display:block;text-decoration:none!important;color:inherit}
 .price-btn:hover{background:rgba(240,179,35,.22);color:#fff3c4!important}
 .tour-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 @media(max-width:760px){.price-btn{width:100%;font-size:16px}.tour-row .tour-btn{width:100%}}
+
+/* Clean button rows: one solid main button, matching outline buttons beside it */
+.no1-hire-btns,.tour-row{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.no1-hire-btns a,.tour-row a{min-height:56px;box-sizing:border-box;font-size:16px;letter-spacing:.1em;padding:0 26px;display:inline-flex;align-items:center;justify-content:center}
+.tour-row .tour-btn{font-size:16px;gap:12px}
+.tour-row .tour-btn i{border-left-width:12px;border-top-width:7px;border-bottom-width:7px}
+.price-btn{color:#cfe3ff!important;border:1px solid #3a5f99;background:rgba(46,123,255,.08);border-radius:4px;font-family:var(--cmg-head,"Rajdhani",sans-serif);font-weight:700;text-transform:uppercase;text-decoration:none!important;transition:.18s}
+.price-btn:hover{border-color:#8fd4ff;background:rgba(46,123,255,.18);color:#fff!important}
+.no1-hire-btns .no1-call{border-color:#3a5f99;background:rgba(46,123,255,.08);color:#cfe3ff!important}
+@media(max-width:760px){.no1-hire-btns a,.tour-row a{width:100%}}
